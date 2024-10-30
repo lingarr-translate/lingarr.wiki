@@ -13,3 +13,7 @@ If you encounter any issues or have questions, please check out our [Discord](ht
 We welcome contributions to Lingarr! Whether it's bug reports, feature requests, or code contributions, please feel free to help out. Visit the [Lingarr](https://github.com/lingarr-translate/lingarr) GitHub repository to get started.
 
 Thank you for using Lingarr!
+
+https://github.com/user-attachments/assets/be753d77-ca53-4867-adea-363145613d2b
+
+
