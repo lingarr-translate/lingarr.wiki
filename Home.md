@@ -3,8 +3,7 @@
 Lingarr is an application that supports both local and SaaS translation services to translate subtitle files
 To begin using Lingarr, please refer to the following guides:
 
-[Installation Guide](https://github.com/lingarr-translate/lingarr/wiki/Installation)  
-[Mapping Configuration](https://github.com/lingarr-translate/lingarr/wiki/Mapping-Configuration)
+[Installation Guide](https://github.com/lingarr-translate/lingarr/blob/main/Readme.MD#usage)  
 
 ### Need Help?
 If you encounter any issues or have questions, please check out our [Discord](https://discord.gg/yThqvHw9Aq) or [open an issue](https://github.com/lingarr-translate/lingarr/issues) on our GitHub repository.
