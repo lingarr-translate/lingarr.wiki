@@ -1,1 +1,0 @@
-this document has been removed as it will be refactored following the latest changes
